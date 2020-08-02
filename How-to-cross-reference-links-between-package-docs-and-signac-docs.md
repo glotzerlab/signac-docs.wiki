@@ -6,7 +6,7 @@ The Dashboard page in signac-docs has a reference ``:ref:`dashboard-security` ``
 
 This reference links to the label `.. _dashboard-security:` here: https://raw.githubusercontent.com/glotzerlab/signac-dashboard/master/doc/security.rst
 
-When rendered, the reference is replaced by a link. The link text (and link target) are the section header below the reference label (Security Guidelines).
+When rendered, the reference is replaced by a link. The link text (and link target) are the section header below the reference label (Security Guidelines). Example: https://docs.signac.io/en/latest/dashboard.html
 
 To create a new cross-reference, add a label like `.. _unique-section-header-name` *above the heading* for the desired link destination, and then add ``:ref:`unique-section-header-name` `` in `signac-docs` (or elsewhere in a package's documentation). The important part is to make sure that `unique-section-header-name` is a *unique name* and won't be used elsewhere. The more descriptive, the better. Ideally it matches the name of the (hopefully unique) section header.
 
