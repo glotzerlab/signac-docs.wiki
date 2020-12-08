@@ -12,4 +12,6 @@ To create a new cross-reference, add a label like `.. _unique-section-header-nam
 
 This cross-referencing works because we have an [intersphinx mapping](https://github.com/glotzerlab/signac-docs/blob/8b8e1138a82ad6b95e5b6aa2ab00e8a2ba786695/docs/source/conf.py#L184-L191) from `signac-docs` to `signac`. It's also possible to link from `signac-flow` or `signac-dashboard` docs to `signac` docs, because they also have intersphinx mappings.
 
-If you want to make sure that your cross-reference is interpreted in some intersphinx namespace, you can write it as `namespace:crossreference` like: ``:ref:`This text links to jinja filters <jinja2:filters>` ``
+If you want to make sure that your cross-reference is interpreted in some intersphinx namespace, you can write it as `namespace:crossreference` like:
+
+``:ref:`This text links to jinja filters <jinja2:filters>` ``
