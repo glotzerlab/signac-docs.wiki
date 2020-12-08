@@ -1,4 +1,4 @@
-Here is an example of how to link from signac-docs to a package's docs. *Don't hardcode links!*
+Here is an example of how to link from signac-docs to a package's docs. *Don't hardcode links!* If you hardcode links, it won't be obvious if the link breaks (Sphinx shows warnings for broken intersphinx references) and the hardcoded link will probably point to a version that is outdated.
 
 This summarizes the Sphinx docs on [Cross-referencing arbitrary locations](https://www.sphinx-doc.org/en/master/usage/restructuredtext/roles.html#cross-referencing-arbitrary-locations), with a bit more explanation and examples specific to the signac project.
 
